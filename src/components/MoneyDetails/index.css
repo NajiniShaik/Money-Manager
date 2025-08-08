@@ -1,0 +1,92 @@
+/* Write your CSS here */
+
+.cards-list {
+  list-style-type: none;
+  padding: 0px;
+  margin: 20px 0px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .cards-list {
+    margin: 20px 0px;
+    flex-direction: row;
+  }
+}
+
+.detailed-card {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .detailed-card {
+    width: 33%;
+    margin-bottom: 0px;
+    margin: 8px;
+  }
+}
+
+.balance-card {
+  background-color: #ecfccb;
+  border: 1px solid #84cc16;
+}
+
+.income-card {
+  background-color: #cffafe;
+  border: 1px solid #06b6d4;
+}
+
+.expenses-card {
+  background-color: #ede9fe;
+  border: 1px solid #7c3aed;
+}
+
+.logo {
+  height: 40px;
+  width: 40px;
+  margin-right: 20px;
+}
+
+@media (min-width: 768px) {
+  .logo {
+    height: 50px;
+    width: 50px;
+  }
+}
+
+.label {
+  color: #7e858e;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Roboto';
+  margin: 0px;
+  padding: 0px;
+  margin-bottom: 10px;
+}
+
+@media (min-with: 768px) {
+  .label {
+    font-size: 17px;
+  }
+}
+
+.amount {
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: 'Roboto';
+  margin: 0px;
+  padding: 0px;
+}
+
+@media (min-width: 768px) {
+  .amount {
+    font-size: 27px;
+  }
+}
