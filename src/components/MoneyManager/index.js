@@ -20,13 +20,27 @@ const transactionTypeOptions = [
 ]
 
 // Write your code here
+const initialTransactionsList = [
+  {
+    id: '1',
+    title: 'Salary',
+    amount: '5000',
+    type: 'INCOME',
+  },
+  {
+    id: '2',
+    title: 'Food',
+    amount: '1000',
+    type: 'EXPENSES',
+  },
+]
 
 class MoneyManager extends Component {
   state = {
     title: '',
     amount: '',
     type: 'INCOME',
-    transactionsList: [],
+    transactionsList: initialTransactionsList,
   }
 
   addTransactions = event => {
@@ -105,7 +119,7 @@ class MoneyManager extends Component {
       <div className="container">
         <div className="detailed-container">
           <div className="greeting-container">
-            <h1 className="greet">Hi, Richard</h1>
+            <h1 className="greet">Hi, USER</h1>
             <p className="caption">
               Welcome back to your <span className="name">Money Manager</span>
             </p>

@@ -6,6 +6,11 @@ const TransactionItem = props => {
 
   const {id, title, amount, type} = transactionDetails
 
+  if (title === '' || amount === '' || isNaN(amount)) {
+  alert('Enter valid title and amount')
+  return
+  }
+
   const onClickDeleteBtn = () => {
     onDeleteTransaction(id)
   }
